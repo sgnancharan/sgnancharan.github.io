@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Next.js build & static export
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment & OS files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
+
+# Reference & setup artifacts (strictly excluded from public release)
+vamsikoneru06.github.io-main/
+vamsikoneru06.github.io-main.zip
+*.zip
+replace-in-site-root/
+desk-preview.html
+README.txt
+ANTIGRAVITY-PROMPT.txt
+AGENTS.md
+
+# Local QA, browser automation & temporary folders
+.gemini/
+docs/
+tests/
+test-results/
+playwright-report/
+lighthouse-report.*
+*.webm
+*.mp4

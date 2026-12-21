@@ -1,0 +1,67 @@
+{
+  "owner": "sgnancharan",
+  "source": "GitHub public REST API",
+  "syncedAt": "2026-12-21T18:39:49.889Z",
+  "repositories": [
+    {
+      "name": "Ai-Agent-For-Drug-Indentification",
+      "full_name": "sgnancharan/Ai-Agent-For-Drug-Indentification",
+      "html_url": "https://github.com/sgnancharan/Ai-Agent-For-Drug-Indentification",
+      "visibility": "public",
+      "default_branch": "main",
+      "description": null,
+      "language": "TypeScript",
+      "updated_at": "2026-10-16T10:21:55Z"
+    },
+    {
+      "name": "airtel-airfiber-openwrt",
+      "full_name": "sgnancharan/airtel-airfiber-openwrt",
+      "html_url": "https://github.com/sgnancharan/airtel-airfiber-openwrt",
+      "visibility": "public",
+      "default_branch": "main",
+      "description": "Repurposing an Airtel AirFiber AAP4221ZY into an OpenWrt Wi-Fi 6 access point using an ESP32 as a UART adapter. Complete hardware documentation, troubleshooting, network configuration and performance benchmarks.",
+      "language": null,
+      "updated_at": "2026-12-14T18:22:15Z"
+    },
+    {
+      "name": "little-listen-lab",
+      "full_name": "sgnancharan/little-listen-lab",
+      "html_url": "https://github.com/sgnancharan/little-listen-lab",
+      "visibility": "public",
+      "default_branch": "main",
+      "description": null,
+      "language": "TypeScript",
+      "updated_at": "2026-11-18T05:49:17Z"
+    },
+    {
+      "name": "moviestream",
+      "full_name": "sgnancharan/moviestream",
+      "html_url": "https://github.com/sgnancharan/moviestream",
+      "visibility": "public",
+      "default_branch": "main",
+      "description": "An intelligent movie discovery engine built with Firebase and TMDB API. Features real-time OTT tracking, regional language support, and a zero-repeat algorithm to eliminate choice paralysis.",
+      "language": "HTML",
+      "updated_at": "2026-04-15T07:42:54Z"
+    },
+    {
+      "name": "onyx-studio-lab",
+      "full_name": "sgnancharan/onyx-studio-lab",
+      "html_url": "https://github.com/sgnancharan/onyx-studio-lab",
+      "visibility": "public",
+      "default_branch": "main",
+      "description": null,
+      "language": "TypeScript",
+      "updated_at": "2026-07-30T15:22:48Z"
+    },
+    {
+      "name": "orv-character-generator",
+      "full_name": "sgnancharan/orv-character-generator",
+      "html_url": "https://github.com/sgnancharan/orv-character-generator",
+      "visibility": "public",
+      "default_branch": "main",
+      "description": null,
+      "language": "JavaScript",
+      "updated_at": "2025-08-07T07:55:40Z"
+    }
+  ]
+}

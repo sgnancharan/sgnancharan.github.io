@@ -1,0 +1,23 @@
+{
+  "name": "S. Gnan Charan",
+  "username": "sgnancharan",
+  "bio": "I’m an AI & ML student in Vizag. I run local models, build backend systems, experiment with hardware and keep a Debian homelab.",
+  "education": {
+    "institution": "NIAT / NSRIT",
+    "source": "Public GitHub profile README"
+  },
+  "location": "Visakhapatnam, India",
+  "avatar": "assets/profile.webp",
+  "links": {
+    "github": "https://github.com/sgnancharan",
+    "linkedin": "https://www.linkedin.com/in/s-gnan-charan-994a1b349/",
+    "email": "mailto:sgnancharan730@gmail.com"
+  },
+  "sections": {
+    "resume": false,
+    "certificates": false,
+    "awards": false,
+    "photoGallery": false
+  },
+  "linkedinVerification": "URL supplied by owner and corroborated by GitHub README; profile content could not be retrieved."
+}

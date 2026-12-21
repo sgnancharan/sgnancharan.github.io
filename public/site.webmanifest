@@ -1,0 +1,31 @@
+{
+  "name": "S Gnan Charan \u2014 Portfolio",
+  "short_name": "Charan",
+  "description": "Portfolio of S. Gnan Charan, a developer exploring artificial intelligence, embedded systems, networking, Linux infrastructure and software engineering.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#F7F4EC",
+  "theme_color": "#F7F4EC",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

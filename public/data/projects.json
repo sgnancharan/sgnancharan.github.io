@@ -1,0 +1,117 @@
+{
+  "projects": [
+    {
+      "id": "arya",
+      "title": "ARYA",
+      "description": "Local voice assistant with wake phrases and a locally running Qwen model. Home Assistant integration is in progress.",
+      "source": "https://github.com/sgnancharan/sgnancharan/blob/main/README.md",
+      "status": "In development",
+      "visualDirection": "Illustrated signal path from microphone to local model to PC and home actions."
+    },
+    {
+      "id": "mediguide",
+      "title": "MediGuide AI",
+      "description": "College hackathon prototype for medicine identification and multilingual explanations using local MedGemma; not a clinical product. No dosage advice.",
+      "source": "https://github.com/sgnancharan/sgnancharan/blob/main/README.md",
+      "status": "Prototype",
+      "repository": "https://github.com/sgnancharan/Ai-Agent-For-Drug-Indentification",
+      "visualDirection": "Original medicine-label typography and a simulated disambiguation interaction."
+    },
+    {
+      "id": "marauder",
+      "title": "ESP32 Marauder",
+      "description": "Owner-built ESP-WROOM-32 project for Wi-Fi penetration testing in authorized environments. No claim of firmware authorship.",
+      "source": "Owner supplied",
+      "status": "Built / owner reported",
+      "visualDirection": "Original board illustration, safe conceptual wireless visualization; no active radio functionality or attack controls."
+    },
+    {
+      "id": "openwrt",
+      "title": "Airtel AirFiber — OpenWrt Conversion",
+      "description": "Replaced the ISP-provided firmware on an Airtel AirFiber AAP4221ZY router with OpenWrt using a MediaTek MT7981B workflow, an ESP32 UART serial bridge, and LuCI Wi-Fi 6 access-point configuration.",
+      "source": "https://github.com/sgnancharan/airtel-airfiber-openwrt",
+      "status": "Project documented",
+      "repository": "https://github.com/sgnancharan/airtel-airfiber-openwrt",
+      "visualDirection": "Interactive router diagram showing Gigabit Ethernet ports, dual-band antennas, indicator LEDs, and conceptual stock-to-OpenWrt firmware transition."
+    },
+    {
+      "id": "arh",
+      "title": "AI Reality Hackers",
+      "description": "Event platform with an AI-assisted solution evaluation backend. Backend development and event coordination.",
+      "source": "Owner supplied",
+      "status": "In development",
+      "visualDirection": "Editorial event ticket and synthetic evaluation flow; no real event data."
+    },
+    {
+      "id": "ganesh",
+      "title": "Ganesh: The Quest",
+      "description": "Team-built 2.5D festival game with pandal assembly, modaks and procession. Charan contributed backgrounds, photo mode and lighting fixes.",
+      "source": "https://github.com/sgnancharan/sgnancharan/blob/main/README.md",
+      "status": "Project documented",
+      "repository": "https://github.com/sgnancharan/ganesh-the-quest",
+      "demo": "https://ganesh-the-quest-game.vercel.app/",
+      "visualDirection": "Illustrated festival scene and link to actual playable game."
+    },
+    {
+      "id": "little-listen",
+      "title": "Little Listen Lab",
+      "description": "Podcast-generation frontend with topic submission, audio playback and a configurable webhook endpoint.",
+      "source": "https://github.com/sgnancharan/sgnancharan/blob/main/README.md",
+      "status": "Project documented",
+      "repository": "https://github.com/sgnancharan/little-listen-lab",
+      "visualDirection": "Paper radio or cassette-inspired interaction; no fictional audio episodes."
+    },
+    {
+      "id": "launch",
+      "title": "ISRO 3D Launch Engine",
+      "description": "Previous portfolio’s Three.js aerospace launch simulation documented in the profile README.",
+      "source": "https://github.com/sgnancharan/sgnancharan/blob/main/README.md",
+      "status": "Project documented",
+      "repository": "https://github.com/sgnancharan/my-portfolio",
+      "demo": "https://s-gnan-charan-portfolio.vercel.app/",
+      "visualDirection": "Original rocket diagram or verified existing demo; do not assume measured FPS."
+    },
+    {
+      "id": "homelab",
+      "title": "Debian Homelab",
+      "description": "Linux administration, self-hosting, storage and boot recovery experiments.",
+      "source": "https://github.com/sgnancharan/sgnancharan/blob/main/README.md",
+      "status": "Project documented",
+      "visualDirection": "Field notebook with illustrated hardware and service topology."
+    },
+    {
+      "id": "swarm",
+      "title": "Docker Swarm",
+      "description": "Container orchestration and service isolation experiments described in the profile README.",
+      "source": "https://github.com/sgnancharan/sgnancharan/blob/main/README.md",
+      "status": "Project documented",
+      "visualDirection": "Interactive paper service diagram with synthetic nodes."
+    },
+    {
+      "id": "moviestream",
+      "title": "MovieStream",
+      "description": "Movie and TV discovery with language and genre filters and streaming-provider information.",
+      "source": "https://github.com/sgnancharan/sgnancharan/blob/main/README.md",
+      "status": "Project documented",
+      "repository": "https://github.com/sgnancharan/moviestream",
+      "demo": "https://sgnancharan.github.io/moviestream/"
+    },
+    {
+      "id": "onyx",
+      "title": "Onyx Studio Lab",
+      "description": "Local technology-services website and estimator, as described in the profile README.",
+      "source": "https://github.com/sgnancharan/sgnancharan/blob/main/README.md",
+      "status": "Project documented",
+      "repository": "https://github.com/sgnancharan/onyx-studio-lab"
+    },
+    {
+      "id": "orv",
+      "title": "ORV Character Generator",
+      "description": "Character creation and illustrated card export, as described in the profile README.",
+      "source": "https://github.com/sgnancharan/sgnancharan/blob/main/README.md",
+      "status": "Project documented",
+      "repository": "https://github.com/sgnancharan/orv-character-generator"
+    }
+  ],
+  "note": "Descriptions are sourced from owner statements or public README, not independently tested. Verify demos and technical claims before publication. Do not auto-publish repository README text."
+}
