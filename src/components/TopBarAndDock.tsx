@@ -100,9 +100,47 @@ export function TopBarAndDock() {
   const [overDark, setOverDark] = useState(false);
   const progressBarRef = useRef<HTMLElement>(null);
   const pctRef = useRef<HTMLElement>(null);
+  const headerRef = useRef<HTMLElement>(null);
   const dockRef = useRef<HTMLElement>(null);
   const lensRef = useRef<HTMLElement>(null);
   const linkRefs = useRef<Record<string, HTMLAnchorElement | null>>({});
+
+  useEffect(() => {
+    const headerEl = headerRef.current;
+    const dockEl = dockRef.current;
+    if (!headerEl || !dockEl) return;
+
+    const root = document.documentElement;
+    let lastSig = "";
+
+    const measure = () => {
+      const topH = Math.max(40, Math.round(headerEl.getBoundingClientRect().height));
+      const dockTop = dockEl.getBoundingClientRect().top;
+      const winH = window.innerHeight || topH + 300;
+      const dockClear = Math.max(54, Math.ceil(winH - dockTop + 8));
+      const vvH = Math.round(window.visualViewport?.height || winH);
+      const availH = Math.max(240, vvH - topH - dockClear);
+      const sig = `${topH}|${dockClear}|${vvH}`;
+      if (sig === lastSig) return;
+      lastSig = sig;
+      root.style.setProperty("--topbar-h", `${topH}px`);
+      root.style.setProperty("--dock-clear", `${dockClear}px`);
+      root.style.setProperty("--svh", `${vvH}px`);
+      root.style.setProperty("--avail-h", `${availH}px`);
+    };
+
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(headerEl);
+    ro.observe(dockEl);
+    window.addEventListener("resize", measure, { passive: true });
+    window.visualViewport?.addEventListener("resize", measure, { passive: true });
+    return () => {
+      ro.disconnect();
+      window.removeEventListener("resize", measure);
+      window.visualViewport?.removeEventListener("resize", measure);
+    };
+  }, []);
 
   useEffect(() => {
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -215,7 +253,7 @@ export function TopBarAndDock() {
 
   return (
     <>
-      <header className="topbar">
+      <header ref={headerRef} className="topbar">
         <a className="topbar-id" href="#top" data-cur="home">
           <img src="./brand-mark.svg" alt="" width={20} height={20} />
           <span>S. Gnan Charan</span>

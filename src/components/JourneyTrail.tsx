@@ -553,9 +553,11 @@ export function JourneyTrail() {
         },
         t
       );
-      tl.to(kin, { pitch: 0, doorOpen: 1, brake: 0.35, duration: 0.65, ease: "power2.out" }, t);
-      tl.to(kin, { exitT: 1, duration: 1.15, ease: "power1.out" }, t + 0.65);
-      tl.to(kin, { finalEnd: 1, duration: 0.85, ease: "power2.out" }, t + 1.8);
+      tl.to(kin, { pitch: 0, doorOpen: 1, brake: 0.35, duration: 0.6, ease: "power2.out" }, t);
+      tl.to(kin, { exitT: 1, duration: 0.95, ease: "power1.out" }, t + 0.6);
+      tl.to(kin, { finalEnd: 1, duration: 1.25, ease: "power2.out" }, t + 1.55);
+      // Hold final parked & open-door destination composition clearly before leaving #journey
+      tl.to({}, { duration: 1.0 }, t + 2.8);
 
       busTl = tl;
       builtW = stick.clientWidth || 1200;
@@ -1101,7 +1103,7 @@ export function JourneyTrail() {
         }
 
         // Boarding (Stops 01..06) & Exiting (Final Stop 07 NIAT/NSRIT) Passengers on Pavement + Open Door Mask
-        const pavementY = isMob ? -82 : -56;
+        const pavementY = isMob ? -72 : -56;
         const startOffset = isMob ? 34 : 148;
         const paxSpacing = isMob ? 22 : 28;
         const curbEdgeX = isMob ? 12 : 18;
@@ -1216,15 +1218,32 @@ export function JourneyTrail() {
           });
         });
 
-        // Final Destination Headline ("Destination reached — the journey continues.")
+        // Final Stop Transition: Keep NIAT/NSRIT card visible on arrival, then crossfade cleanly into Ending Message
+        const finalIdx = BUS_STOPS.length - 1;
+        const finalCardEl = stopElRefs.current[finalIdx]?.querySelector<HTMLElement>(".j-ms-card");
+        if (finalCardEl) {
+          if (finalEndT > 0.001) {
+            const cardOut = ease(clamp01(finalEndT / 0.42));
+            finalCardEl.style.transition = "none";
+            finalCardEl.style.opacity = Math.max(0, 1 - cardOut).toFixed(3);
+            finalCardEl.style.transform = `translateY(${(-6 - cardOut * 16).toFixed(1)}px) scale(${(1.03 - cardOut * 0.05).toFixed(3)})`;
+          } else {
+            finalCardEl.style.transition = "";
+            finalCardEl.style.opacity = "";
+            finalCardEl.style.transform = "";
+          }
+        }
+
+        // Final Destination Headline ("Destination reached — the journey continues.") enters only after card clears
+        const endShow = ease(clamp01((finalEndT - 0.42) / 0.58));
         if (endingRef.current) {
-          endingRef.current.style.opacity = ease(finalEndT).toFixed(3);
-          endingRef.current.style.transform = `translate3d(0, ${((1 - ease(finalEndT)) * 22).toFixed(1)}px, 0)`;
+          endingRef.current.style.opacity = endShow.toFixed(3);
+          endingRef.current.style.transform = `translate3d(0, ${((1 - endShow) * 18).toFixed(1)}px, 0)`;
         }
         if (endingUnderlineRef.current) {
           const len = endingUnderlineRef.current.getTotalLength();
           endingUnderlineRef.current.style.strokeDasharray = `${len}`;
-          endingUnderlineRef.current.style.strokeDashoffset = `${(len * (1 - ease(finalEndT))).toFixed(1)}`;
+          endingUnderlineRef.current.style.strokeDashoffset = `${(len * (1 - endShow)).toFixed(1)}`;
         }
       }
 

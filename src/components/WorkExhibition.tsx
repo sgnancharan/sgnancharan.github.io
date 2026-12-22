@@ -545,6 +545,8 @@ export function WorkExhibition({
               }
               aria-label={proj.title}
               onPointerMove={(e) => {
+                if (e.pointerType !== "mouse") return;
+                if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
                 if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
                 if (dragRef.current?.moved) return;
                 const r = e.currentTarget.getBoundingClientRect();
@@ -560,7 +562,7 @@ export function WorkExhibition({
                 <ProjectSvg id={proj.id} />
               </div>
 
-              <div>
+              <div className="pcard-body">
                 <div className="pk">
                   <span>{proj.role.toUpperCase()}</span>
                   <span className="pst">{proj.status}</span>

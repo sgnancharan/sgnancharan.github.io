@@ -18,6 +18,11 @@
   --shadow-card: 0 10px 24px -12px rgba(34, 33, 31, 0.34);
   --shadow-lift: 0 22px 44px -14px rgba(34, 33, 31, 0.45);
   --shadow-hard: 6px 6px 0 var(--ink);
+
+  --topbar-h: calc(46px + env(safe-area-inset-top, 0px));
+  --dock-clear: calc(68px + env(safe-area-inset-bottom, 0px));
+  --svh: 100svh;
+  --avail-h: calc(var(--svh) - var(--topbar-h) - var(--dock-clear));
 }
 
 *,
@@ -28,7 +33,7 @@
 }
 
 html {
-  scroll-padding-top: 46px;
+  scroll-padding-top: var(--topbar-h);
   scrollbar-gutter: stable;
   background: var(--paper);
 }
@@ -504,7 +509,7 @@ html.nav-locked body {
 /* ---------- 1. HOME: 2600x1800 Spatial Playground ---------- */
 .desk-wrap {
   position: relative;
-  height: calc(100svh - 46px);
+  height: calc(var(--svh, 100svh) - var(--topbar-h, 46px));
   min-height: 620px;
   max-height: 1040px;
   overflow: clip;
@@ -1884,6 +1889,12 @@ html.nav-locked body {
   width: 100%;
   height: 100%;
   display: block;
+}
+
+.pcard-body {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
 }
 
 .owrt-art {
@@ -3308,10 +3319,12 @@ html.nav-locked body {
   }
 
   .morph-stick {
+    top: var(--topbar-h, 46px);
+    height: calc(var(--svh, 100svh) - var(--topbar-h, 46px));
     display: flex;
     flex-direction: column;
     gap: 10px;
-    padding: 10px 14px calc(68px + env(safe-area-inset-bottom, 0px));
+    padding: 10px 14px var(--dock-clear, 68px);
   }
 
   .morph-vis-stage {
@@ -3460,7 +3473,7 @@ html.nav-locked body {
   }
 
   .origin-sticky {
-    padding: 58px 12px calc(84px + env(safe-area-inset-bottom, 0px));
+    padding: 58px 12px calc(var(--dock-clear, 68px) + 16px);
   }
 
   .origin-sticky.tall {
@@ -3536,12 +3549,93 @@ html.nav-locked body {
   /* Dedicated Portrait Journey Film Diorama (raises horizon & strictly separates story / stage / HUD / dock) */
   .journey-sec {
     height: 1060svh;
-    scroll-margin-top: calc(46px + env(safe-area-inset-top, 0px));
+    scroll-margin-top: var(--topbar-h, 46px);
   }
 
   .jstick {
-    top: calc(46px + env(safe-area-inset-top, 0px));
-    height: calc(100svh - 46px - env(safe-area-inset-top, 0px));
+    top: var(--topbar-h, 46px);
+    height: calc(var(--svh, 100svh) - var(--topbar-h, 46px));
+  }
+
+  .work-sec {
+    scroll-margin-top: var(--topbar-h, 46px);
+    padding-bottom: calc(var(--dock-clear, 68px) + 10px);
+  }
+
+  .work-filters {
+    margin-bottom: 12px;
+    gap: 6px;
+  }
+
+  .work-filters button {
+    min-height: 36px;
+    padding: 0 11px 0 9px;
+    font-size: 12.5px;
+    gap: 6px;
+  }
+
+  .work-track {
+    align-items: start;
+    padding: 12px 14px 18px;
+    gap: 14px;
+  }
+
+  .pcard {
+    width: min(370px, calc(100vw - 28px));
+    max-height: calc(var(--avail-h, calc(100svh - 118px)) - 14px);
+    display: flex;
+    flex-direction: column;
+    padding: 12px 13px;
+    gap: 9px;
+    overflow: hidden;
+  }
+
+  .pcard .part {
+    flex: 0 0 auto;
+    aspect-ratio: auto;
+    height: clamp(104px, 20svh, 166px);
+  }
+
+  .pcard-body {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    -webkit-overflow-scrolling: touch;
+    padding-right: 2px;
+  }
+
+  .pcard .pk {
+    font-size: 9.5px;
+    margin-bottom: 4px;
+    gap: 4px 6px;
+  }
+
+  .pcard h3 {
+    font-size: clamp(20px, 5.2vw, 26px);
+    line-height: 1.04;
+  }
+
+  .pcard p {
+    margin: 5px 0 7px;
+    font-size: clamp(12.5px, 3.25vw, 14px);
+    line-height: 1.38;
+  }
+
+  .pcard .ptags {
+    gap: 5px;
+  }
+
+  .pcard .ptags span {
+    font-size: 9.5px;
+    padding: 2px 6px;
+  }
+
+  .pcard .pfoot {
+    margin-top: auto;
+    padding-top: 8px;
+    font-size: 13px;
+    gap: 12px;
   }
 
   .j-story {
@@ -3625,45 +3719,48 @@ html.nav-locked body {
   }
 
   .j-road-asphalt {
-    height: calc(clamp(248px, 32svh, 290px) + env(safe-area-inset-bottom, 0px));
+    height: calc(clamp(154px, 17.5svh, 186px) + var(--dock-clear, 68px));
   }
 
   .j-road-lane {
-    bottom: calc(192px + env(safe-area-inset-bottom, 0px));
+    bottom: calc(var(--dock-clear, 68px) + 114px);
   }
 
   .j-road-city {
-    bottom: calc(clamp(246px, 32svh, 288px) + env(safe-area-inset-bottom, 0px) - 2px);
-    height: clamp(120px, 17svh, 175px);
+    bottom: calc(var(--dock-clear, 68px) + clamp(152px, 17.5svh, 184px));
+    height: clamp(118px, 16svh, 168px);
   }
 
   .j-road-mid {
-    bottom: calc(clamp(246px, 32svh, 288px) + env(safe-area-inset-bottom, 0px) - 2px);
-    height: clamp(190px, 26svh, 250px);
+    bottom: calc(var(--dock-clear, 68px) + clamp(152px, 17.5svh, 184px));
+    height: clamp(185px, 25svh, 240px);
   }
 
   .j-hero-car {
     left: 24px;
-    bottom: calc(156px + env(safe-area-inset-bottom, 0px));
+    bottom: calc(var(--dock-clear, 68px) + 86px);
     width: min(104px, 26.5vw);
   }
 
   .j-hero-bus {
     left: 0;
-    bottom: calc(154px + env(safe-area-inset-bottom, 0px));
+    bottom: calc(var(--dock-clear, 68px) + 84px);
     width: min(266px, 68vw);
   }
 
   .j-fg-road {
-    bottom: calc(144px + env(safe-area-inset-bottom, 0px));
-    height: 30px;
+    bottom: calc(var(--dock-clear, 68px) + 78px);
+    height: 26px;
   }
 
   .j-ending-simple {
-    left: 50%;
-    top: 23%;
-    margin-left: -165px;
-    width: 330px;
+    left: 12px;
+    right: 12px;
+    top: clamp(66px, 11.5svh, 122px);
+    margin-left: 0;
+    margin-inline: auto;
+    width: auto;
+    max-width: 360px;
   }
 
   .j-ending-text {
@@ -3697,8 +3794,8 @@ html.nav-locked body {
 
   .desk-stage {
     position: relative;
-    height: calc(100svh - 46px);
-    min-height: 500px;
+    height: calc(var(--svh, 100svh) - var(--topbar-h, 46px));
+    min-height: 460px;
     max-height: 920px;
     overflow: clip;
     touch-action: pan-y;
@@ -3833,7 +3930,7 @@ html.nav-locked body {
   }
 
   .morph-stick {
-    padding: 8px 10px calc(64px + env(safe-area-inset-bottom, 0px));
+    padding: 8px 10px var(--dock-clear, 64px);
     gap: 8px;
   }
 
@@ -4107,6 +4204,16 @@ html.nav-locked body {
     height: auto;
   }
 
+  .pcard {
+    max-height: calc(var(--avail-h, calc(100svh - 104px)) - 8px);
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .pcard .part {
+    height: clamp(82px, 24svh, 118px);
+  }
+
   .j-story-headline {
     font-size: 28px;
   }
@@ -4138,13 +4245,79 @@ html.nav-locked body {
   }
 
   .j-hero-car {
-    width: 15vw;
-    bottom: 58px;
+    width: min(92px, 16vw);
+    bottom: 56px;
   }
 
   .j-hero-bus {
-    width: 38vw;
-    bottom: 56px;
+    width: min(210px, 34vw);
+    bottom: 54px;
+  }
+
+  .j-road-asphalt {
+    height: 110px;
+  }
+
+  .j-road-lane {
+    bottom: 72px;
+  }
+
+  .j-road-traffic {
+    bottom: 84px;
+  }
+
+  .j-road-city,
+  .j-road-mid {
+    bottom: 108px;
+  }
+
+  .j-road-milestones {
+    bottom: 108px;
+    height: 92px;
+  }
+
+  .j-road-pax {
+    bottom: 44px;
+    height: 112px;
+  }
+
+  .j-stop-shelter {
+    width: 124px;
+    height: 64px;
+  }
+
+  .j-ms-card {
+    bottom: 68px;
+    left: -30px;
+    width: 170px;
+  }
+
+  .j-rail-hud,
+  .j-hud,
+  .j-bus-hud {
+    top: 48px;
+    bottom: auto;
+    left: auto;
+    right: 10px;
+    width: min(250px, 38vw);
+  }
+
+  .j-ending-simple {
+    top: 52px;
+    left: auto;
+    right: 14px;
+    margin: 0;
+    width: min(300px, 44vw);
+    max-width: none;
+    text-align: right;
+  }
+
+  .j-ending-line {
+    margin: 4px 0 0 auto;
+  }
+
+  .j-ending-text {
+    font-size: clamp(20px, 4.4vw, 28px);
   }
 
   .bottom-dock {
@@ -4186,12 +4359,13 @@ html.nav-locked body {
   position: relative;
   z-index: 2;
   width: min(460px, 92vw);
+  max-height: calc(var(--svh, 100svh) - 24px);
+  overflow-y: auto;
   padding-bottom: 18px;
   background: var(--card-bg);
   border: 2.5px solid var(--ink);
   border-radius: 12px;
   box-shadow: 8px 8px 0 var(--ink);
-  overflow: hidden;
 }
 
 .sgc-lhd {
@@ -5604,7 +5778,7 @@ html.nav-locked body {
   .j-hud,
   .j-bus-hud {
     top: auto;
-    bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+    bottom: var(--dock-clear, 64px);
     left: 10px;
     right: 10px;
     width: auto;
@@ -5655,7 +5829,7 @@ html.nav-locked body {
   }
 
   .j-road-traffic {
-    bottom: calc(208px + env(safe-area-inset-bottom, 0px));
+    bottom: calc(var(--dock-clear, 68px) + 134px);
   }
 
   .j-traffic-item.auto {
@@ -5667,12 +5841,12 @@ html.nav-locked body {
   }
 
   .j-road-milestones {
-    bottom: calc(clamp(246px, 32svh, 288px) + env(safe-area-inset-bottom, 0px));
+    bottom: calc(var(--dock-clear, 68px) + clamp(152px, 17.5svh, 184px));
     height: 200px;
   }
 
   .j-road-pax {
-    bottom: calc(174px + env(safe-area-inset-bottom, 0px));
+    bottom: calc(var(--dock-clear, 68px) + 112px);
     height: 122px;
   }
 
