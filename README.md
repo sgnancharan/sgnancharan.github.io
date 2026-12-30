@@ -1,7 +1,7 @@
 # 🖋️ S. Gnan Charan | Editorial Portfolio
 ### *Handcrafted Spatial Workbench, Tactile Storytelling & Interactive Engineering Exhibition*
 
-[![Live Site](https://img.shields.io/badge/Live-sgnancharan.github.io-2949DB?style=for-the-badge&logo=githubpages&logoColor=white)](https://sgnancharan.github.io/)
+[![Live Site](https://img.shields.io/badge/Live-charan.coded.in.net-2949DB?style=for-the-badge&logo=githubpages&logoColor=white)](https://charan.coded.in.net/)
 [![Next.js](https://img.shields.io/badge/Next.js%2016-Static%20Export-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-149eca?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Strict%205.x-3178c6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -18,7 +18,7 @@
 
 ## 🌟 What is this Portfolio?
 
-**S. Gnan Charan | Portfolio** is an interactive creative-developer website built around tactile desk props, synchronized Canvas 2D lighting, lazy-loaded WebGL shaders, and scroll-choreographed SVG short-film storytelling — compiled cleanly into a static Next.js export (`output: "export"`) hosted at **[https://sgnancharan.github.io/](https://sgnancharan.github.io/)**.
+**S. Gnan Charan | Portfolio** is an interactive creative-developer website built around tactile desk props, synchronized Canvas 2D lighting, lazy-loaded WebGL shaders, and scroll-choreographed SVG short-film storytelling — compiled cleanly into a static Next.js export (`output: "export"`) hosted at **[https://charan.coded.in.net/](https://charan.coded.in.net/)**.
 
 ```
  ┌──────────────────────┐      ┌─────────────────────────┐      ┌─────────────────────────┐
@@ -29,12 +29,12 @@
                                                                              ▼
  ┌──────────────────────┐      ┌─────────────────────────┐      ┌─────────────────────────┐
  │   GitHub Pages CDN   │ ◄─── │  Security & Link Audit  │ ◄─── │  GSAP + Three.js + DOM  │
- │  sgnancharan.github  │      │  (deploy.yml CI Check)  │      │  (9 Interactive Scenes) │
+ │  charan.coded.in.net │      │  (deploy.yml CI Check)  │      │  (9 Interactive Scenes) │
  └──────────────────────┘      └─────────────────────────┘      └─────────────────────────┘
 ```
 
 <p align="center">
-  <a href="https://sgnancharan.github.io/">
+  <a href="https://charan.coded.in.net/">
     <img src="public/og-image.png" alt="S. Gnan Charan — Personal Portfolio Preview Banner" width="88%" />
   </a>
 </p>
@@ -218,7 +218,7 @@ Every push to `main` runs [`.github/workflows/deploy.yml`](.github/workflows/dep
 2. Enforces `npm run lint` and `npx tsc --noEmit`.
 3. Refreshes `public/data/github-repositories.json` via `npm run sync:github` and compiles the static export via `npm run build`.
 4. Verifies `out/index.html`, `out/.nojekyll`, excluded repository filters, and zero secret patterns in `out/`.
-5. Deploys only the verified `./out` artifact to **[https://sgnancharan.github.io/](https://sgnancharan.github.io/)**.
+5. Deploys only the verified `./out` artifact to **[https://charan.coded.in.net/](https://charan.coded.in.net/)**.
 
 ---
 
@@ -236,7 +236,7 @@ Every push to `main` runs [`.github/workflows/deploy.yml`](.github/workflows/dep
 ## 👨‍💻 Author & Links
 
 - **Author:** S. Gnan Charan (NIAT / NSRIT — Visakhapatnam, India)
-- **Live Portfolio:** [https://sgnancharan.github.io/](https://sgnancharan.github.io/)
+- **Live Portfolio:** [https://charan.coded.in.net/](https://charan.coded.in.net/)
 - **GitHub:** [https://github.com/sgnancharan](https://github.com/sgnancharan)
 - **LinkedIn:** [https://www.linkedin.com/in/s-gnan-charan-994a1b349/](https://www.linkedin.com/in/s-gnan-charan-994a1b349/)
 - **Email:** [sgnancharan730@gmail.com](mailto:sgnancharan730@gmail.com)

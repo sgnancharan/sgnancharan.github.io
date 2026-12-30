@@ -52,7 +52,7 @@ const silkscreen = Silkscreen({
   display: "swap",
 });
 
-const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sgnancharan.github.io/";
+const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://charan.coded.in.net/";
 const SITE_URL = rawSiteUrl.endsWith("/") ? rawSiteUrl : `${rawSiteUrl}/`;
 const SITE_TITLE = "S. Gnan Charan | Portfolio";
 const SITE_DESCRIPTION =
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
   description: SITE_DESCRIPTION,
   authors: [{ name: "S. Gnan Charan", url: "https://github.com/sgnancharan" }],
   alternates: {
-    canonical: "https://sgnancharan.github.io/",
+    canonical: SITE_URL,
   },
   manifest: "./site.webmanifest",
   icons: {

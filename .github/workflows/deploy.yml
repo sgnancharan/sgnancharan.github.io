@@ -47,7 +47,7 @@ jobs:
 
       - name: Build static export
         env:
-          NEXT_PUBLIC_SITE_URL: "https://sgnancharan.github.io/"
+          NEXT_PUBLIC_SITE_URL: "https://charan.coded.in.net/"
         run: npm run build
 
       - name: Verify production output & security hygiene
