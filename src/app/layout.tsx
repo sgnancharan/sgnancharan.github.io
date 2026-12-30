@@ -54,9 +54,9 @@ const silkscreen = Silkscreen({
 
 const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://charan.coded.in.net/";
 const SITE_URL = rawSiteUrl.endsWith("/") ? rawSiteUrl : `${rawSiteUrl}/`;
-const SITE_TITLE = "S. Gnan Charan | Portfolio";
+const SITE_TITLE = "Charan — S. Gnan Charan | Portfolio";
 const SITE_DESCRIPTION =
-  "Portfolio of S. Gnan Charan, a developer exploring artificial intelligence, embedded systems, networking, Linux infrastructure and software engineering.";
+  "Official portfolio of Charan (S. Gnan Charan / Salapu Gnan Charan), AI & ML developer at NIAT / NSRIT in Visakhapatnam building local AI (ARYA), MediGuide, SubmitSafe, ESP32, OpenWrt, and Linux systems.";
 
 export const viewport: Viewport = {
   themeColor: "#F7F4EC",
@@ -68,7 +68,21 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,
+  applicationName: "Charan — S. Gnan Charan Portfolio",
+  keywords: [
+    "Charan",
+    "Gnan Charan",
+    "S. Gnan Charan",
+    "Salapu Gnan Charan",
+    "sgnancharan",
+    "Charan portfolio",
+    "Gnan Charan portfolio",
+    "Visakhapatnam developer",
+    "NIAT NSRIT",
+  ],
   authors: [{ name: "S. Gnan Charan", url: "https://github.com/sgnancharan" }],
+  creator: "S. Gnan Charan",
+  publisher: "S. Gnan Charan",
   alternates: {
     canonical: SITE_URL,
   },
@@ -84,11 +98,14 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "profile",
-    siteName: "S. Gnan Charan",
+    siteName: "Charan — S. Gnan Charan",
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
     url: SITE_URL,
     locale: "en_IN",
+    firstName: "Gnan Charan",
+    lastName: "Salapu",
+    username: "sgnancharan",
     images: [
       {
         url: "./og-image.png",
@@ -117,7 +134,8 @@ const jsonLd = {
       "@type": "WebSite",
       "@id": `${SITE_URL}#website`,
       url: SITE_URL,
-      name: "S. Gnan Charan",
+      name: "Charan",
+      alternateName: ["S. Gnan Charan", "Gnan Charan", "Charan Portfolio", "charan.coded.in.net"],
       inLanguage: "en",
     },
     {
@@ -125,6 +143,7 @@ const jsonLd = {
       "@id": `${SITE_URL}#page`,
       url: SITE_URL,
       name: SITE_TITLE,
+      mainEntityOfPage: SITE_URL,
       isPartOf: { "@id": `${SITE_URL}#website` },
       mainEntity: { "@id": `${SITE_URL}#person` },
     },
@@ -132,11 +151,29 @@ const jsonLd = {
       "@type": "Person",
       "@id": `${SITE_URL}#person`,
       name: "S. Gnan Charan",
-      alternateName: ["Gnan Charan", "sgnancharan"],
+      givenName: "Gnan Charan",
+      familyName: "Salapu",
+      additionalName: "S.",
+      alternateName: ["Charan", "Gnan Charan", "S Gnan Charan", "Salapu Gnan Charan", "sgnancharan"],
+      jobTitle: "AI & ML Student and Systems Developer",
       url: SITE_URL,
+      mainEntityOfPage: SITE_URL,
       image: `${SITE_URL}assets/profile.webp`,
+      email: "mailto:sgnancharan730@gmail.com",
       description:
-        "AI & ML student at NIAT / NSRIT in Visakhapatnam, India. Works on local models, backend systems, hardware tinkering, and Debian homelab infrastructure.",
+        "AI & ML student at NIAT / NSRIT in Visakhapatnam, India. Works on local models (ARYA), MediGuide, SubmitSafe, ESP32 hardware tinkering, OpenWrt networking, and Debian homelab infrastructure.",
+      knowsAbout: [
+        "Artificial Intelligence",
+        "Local AI",
+        "Embedded Systems",
+        "ESP32",
+        "OpenWrt",
+        "Docker",
+        "Debian Linux",
+        "Next.js",
+        "TypeScript",
+        "Systems Engineering",
+      ],
       affiliation: {
         "@type": "CollegeOrUniversity",
         name: "NIAT / NSRIT",
@@ -148,6 +185,7 @@ const jsonLd = {
       sameAs: [
         "https://github.com/sgnancharan",
         "https://www.linkedin.com/in/s-gnan-charan-994a1b349/",
+        "https://charan.coded.in.net/",
       ],
     },
   ],

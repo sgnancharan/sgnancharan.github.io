@@ -126,7 +126,7 @@ export function ContactPoster({ profile }: { profile: ProfileData }) {
               className="postcard-action"
               href={profile.links.github}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener noreferrer me"
               data-cur="open"
             >
               @{profile.username} ↗
@@ -139,7 +139,7 @@ export function ContactPoster({ profile }: { profile: ProfileData }) {
               className="postcard-action"
               href={profile.links.linkedin}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener noreferrer me"
               data-cur="open"
             >
               s-gnan-charan ↗
