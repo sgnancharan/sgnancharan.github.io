@@ -702,7 +702,7 @@ export function DeskHero({ avatarSrc, projectCount = 15 }: { avatarSrc: string; 
               onPointerEnter={() => jitterSlices(1.8)}
               onPointerLeave={() => jitterSlices(0.08)}
             >
-              <SlicedWord text="Gnan" tone="cob" />
+              <SlicedWord text="Gnan" tone="cob" />{" "}
               <SlicedWord text="Charan." tone="ink" />
             </h1>
             <p className="desk-sub">
