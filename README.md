@@ -63,7 +63,7 @@
 - Feathered **Canvas 2D lighting mask** reveals active and previously visited sections without obscuring dark-ink legibility.
 
 ### 🎞️ 4. Horizontal Project Filmstrip & Router Switcher (`WorkExhibition`)
-- Scroll-snapping horizontal showcase covering **13 curated builds** with category filter pills (`All`, `Local AI & Backend`, `Systems & Hardware`, `Web & Games`).
+- Scroll-snapping horizontal showcase covering **15 curated builds** with category filter pills (`All`, `Local AI & Backend`, `Systems & Hardware`, `Web & Games`).
 - Interactive **Airtel AirFiber `AAP4221ZY`** router artwork toggling visually between Stock ISP firmware and **OpenWrt + LuCI** access-point mode.
 - Mobile viewports lock each card inside `--avail-h` (`WorkExhibition` + `.pcard-body`) with proportional illustrations so every tile and footer fits on a single screen above the dock.
 - Expandable **Public GitHub Catalog Drawer** powered by `scripts/sync-github.mjs` with offline cache resilience and permanent exclusion rules.
@@ -99,11 +99,13 @@
 | Project | Stack / Platform | Scope & Notes | Link |
 | :--- | :--- | :--- | :--- |
 | **ARYA** | Local Qwen · Wake Word · Home Assistant | Offline-first local voice assistant routing PC & smart-home intents *(active development)*. | [Profile README](https://github.com/sgnancharan/sgnancharan/blob/main/README.md) |
+| **SUBMITSAFE** | Next.js 16.5 · React 19 · TypeScript · Supabase · Gemini | AI-assisted document verification & application readiness scorer (40/30/30 checks) with interactive preview. | [`SubmitSafe`](https://github.com/sgnancharan/SubmitSafe) |
 | **MediGuide AI** | Next.js 16 · MedGemma 4B IT · TypeScript | Air-gapped multilingual medicine identification prototype across 6 Indian & English scripts *(non-clinical)*. | [`Ai-Agent-For-Drug-Indentification`](https://github.com/sgnancharan/Ai-Agent-For-Drug-Indentification) |
 | **Airtel AirFiber — OpenWrt Conversion** | MediaTek MT7981B · ESP32 UART · OpenWrt · LuCI | Investigated serial boot logs & bootloader to flash OpenWrt onto owner's AAP4221ZY router. | [`airtel-airfiber-openwrt`](https://github.com/sgnancharan/airtel-airfiber-openwrt) |
 | **ESP32 Marauder** | ESP-WROOM-32 · 2.4 GHz Bench | Owner-built hardware bench for authorized wireless security testing *(upstream firmware credited)*. | Owner lab build |
 | **AI Reality Hackers** | Backend API · Event Coordination | Event platform featuring an AI-assisted evaluation backend pipeline *(in development)*. | Owner build |
 | **Debian Homelab & Docker Swarm** | Debian 13 · Docker Swarm · Jellyfin | Bare-metal Linux host recovery (MBR), media self-hosting, and multi-service Swarm networking. | [Profile README](https://github.com/sgnancharan/sgnancharan/blob/main/README.md) |
+| **Paid by Pixels** | React 19 · TypeScript · Vite · GSAP · Three.js | Brutalist agency showcase with 6 interactive studio demos, A4 downloadable resume PDFs, and pre-filled quote requests. | [`paid-by-pixels`](https://github.com/sgnancharan/paid-by-pixels) |
 | **Web & Game Builds** | Next.js · Three.js · Canvas 2.5D | *Ganesh: The Quest*, *Little Listen Lab*, *MovieStream*, *ISRO 3D Launch Engine*, *Onyx Studio Lab*, *ORV Character Generator*. | [GitHub Profile](https://github.com/sgnancharan) |
 
 ---
@@ -120,7 +122,7 @@ sgnancharan.github.io/
 │   ├── assets/profile.webp            # Owner-supplied portrait image
 │   ├── data/
 │   │   ├── profile.json               # Personal links, bio, location & section visibility flags
-│   │   ├── projects.json              # Curated 13-project exhibition dataset
+│   │   ├── projects.json              # Curated 15-project exhibition dataset
 │   │   └── github-repositories.json   # Filtered public GitHub REST cache
 │   ├── .nojekyll                      # Ensures _next/ static bundles deploy cleanly on Pages
 │   ├── 404.html                       # Editorial static fallback page
@@ -152,7 +154,7 @@ sgnancharan.github.io/
 │   │   ├── RailwayLedBoard.tsx        # Animated amber dot-matrix station/route LED simulator
 │   │   ├── ToolsKeyboard.tsx          # 16-key interactive mechanical keyboard + audio clack synth
 │   │   ├── TopBarAndDock.tsx          # Ticker bar, Liquid Glass dock & ResizeObserver metrics
-│   │   └── WorkExhibition.tsx         # 13-card exhibition filmstrip, OpenWrt art & GitHub drawer
+│   │   └── WorkExhibition.tsx         # 15-card exhibition filmstrip, OpenWrt art & GitHub drawer
 │   └── lib/
 │       └── portfolio-data.ts          # Project categorization, sorting & blocklist guards
 ├── next.config.ts                     # output: "export", trailingSlash: true, images.unoptimized

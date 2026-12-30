@@ -220,7 +220,7 @@ function SlicedWord({ text, tone }: { text: string; tone: "cob" | "ink" }) {
   );
 }
 
-export function DeskHero({ avatarSrc }: { avatarSrc: string }) {
+export function DeskHero({ avatarSrc, projectCount = 15 }: { avatarSrc: string; projectCount?: number }) {
   const wrapRef = useRef<HTMLElement>(null);
   const stageRef = useRef<HTMLDivElement>(null);
   const boardRef = useRef<HTMLDivElement>(null);
@@ -792,7 +792,7 @@ export function DeskHero({ avatarSrc }: { avatarSrc: string }) {
             <path d="M6 20a10 10 0 0110-10h38l12 12h68a10 10 0 0110 10v72a10 10 0 01-10 10H16A10 10 0 016 104z" fill="#4865EA" stroke="#22211F" strokeWidth="3" />
             <path d="M6 38a10 10 0 0110-10h118a10 10 0 0110 10v66a10 10 0 01-10 10H16A10 10 0 016 104z" fill="#2949DB" stroke="#22211F" strokeWidth="3" />
             <text x="75" y="84" textAnchor="middle" style={{ font: "28px sans-serif", fontWeight: 900, fill: "#FFFDF6" }}>
-              12
+              {projectCount}
             </text>
           </svg>
           <b>projects/ ↗</b>

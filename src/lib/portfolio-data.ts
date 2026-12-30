@@ -71,7 +71,9 @@ const EXCLUDED_REPOS = new Set([
 
 const PRIORITY_IDS = [
   "arya",
+  "submitsafe",
   "mediguide",
+  "paid-by-pixels",
   "marauder",
   "openwrt",
   "arh",
@@ -87,6 +89,11 @@ const PROJECT_DETAILS: Record<
     category: "ai",
     role: "Creator · local voice & automation",
     tech: ["Wake phrases", "Local Qwen", "Home Assistant (WIP)"],
+  },
+  submitsafe: {
+    category: "ai",
+    role: "Creator · full-stack & verification backend",
+    tech: ["Next.js 16", "Supabase Edge + RLS", "Gemini + SerpApi", "40/30/30 scoring"],
   },
   mediguide: {
     category: "ai",
@@ -117,6 +124,11 @@ const PROJECT_DETAILS: Record<
     category: "web",
     role: "Backgrounds, photo mode & lighting fixes",
     tech: ["2.5D festival game", "Background art", "Photo mode & lighting"],
+  },
+  "paid-by-pixels": {
+    category: "web",
+    role: "Creator · studio site & PDF engine",
+    tech: ["React 19 + Vite", "GSAP + Three.js", "Tailwind CSS v4", "A4 PDF generator"],
   },
   "little-listen": {
     category: "web",
@@ -191,8 +203,10 @@ export interface TimelineMilestone {
 
 const AREA_MAP: Record<string, ProjectAreaKey> = {
   arya: "ai",
+  submitsafe: "backend",
   mediguide: "ai",
   arh: "backend",
+  "paid-by-pixels": "web",
   ganesh: "web",
   "little-listen": "web",
   launch: "web",

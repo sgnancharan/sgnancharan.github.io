@@ -9,6 +9,16 @@
       "visualDirection": "Illustrated signal path from microphone to local model to PC and home actions."
     },
     {
+      "id": "submitsafe",
+      "title": "SUBMITSAFE",
+      "description": "AI-powered application research, requirements verification & document readiness platform built with Next.js 16, Supabase Edge Functions, RLS, Gemini, and deterministic 40/30/30 scoring.",
+      "source": "https://github.com/sgnancharan/SubmitSafe",
+      "status": "Live preview",
+      "repository": "https://github.com/sgnancharan/SubmitSafe",
+      "demo": "https://submitsafe.coded.in.net/",
+      "visualDirection": "Document readiness checklist card and verified requirement flow."
+    },
+    {
       "id": "mediguide",
       "title": "MediGuide AI",
       "description": "College hackathon prototype for medicine identification and multilingual explanations using local MedGemma; not a clinical product. No dosage advice.",
@@ -51,6 +61,15 @@
       "repository": "https://github.com/sgnancharan/ganesh-the-quest",
       "demo": "https://ganesh-the-quest-game.vercel.app/",
       "visualDirection": "Illustrated festival scene and link to actual playable game."
+    },
+    {
+      "id": "paid-by-pixels",
+      "title": "Paid by Pixels",
+      "description": "Production studio website built with React 19, Vite, GSAP ScrollTrigger, Lenis, Three.js, six interactive studio showcases, downloadable A4 sample resume PDFs, and Google Forms quote pre-fill.",
+      "source": "https://github.com/sgnancharan/paid-by-pixels",
+      "status": "Project documented",
+      "repository": "https://github.com/sgnancharan/paid-by-pixels",
+      "visualDirection": "Brutalist editorial studio grid with interactive A4 resume and WebGL pixel block."
     },
     {
       "id": "little-listen",

@@ -63,7 +63,7 @@ export default function HomePage() {
       <TopBarAndDock />
 
       <main id="main-content" tabIndex={-1}>
-        <DeskHero avatarSrc={avatarSrc} />
+        <DeskHero avatarSrc={avatarSrc} projectCount={numbersStats.totalCurated} />
 
         <AboutSpread profile={profile} />
 

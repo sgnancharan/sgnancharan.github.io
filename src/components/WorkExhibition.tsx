@@ -153,6 +153,84 @@ function ProjectSvg({ id }: { id: string }) {
           </text>
         </svg>
       );
+    case "submitsafe":
+      return (
+        <svg viewBox="0 0 380 230" role="img" aria-label="SUBMITSAFE requirements verification and document readiness diagram">
+          <rect x="26" y="28" width="328" height="174" rx="8" fill="#FFFDF6" stroke="#22211F" strokeWidth="2.5" />
+          <rect x="26" y="28" width="328" height="30" rx="6" fill="#2949DB" stroke="#22211F" strokeWidth="2.2" />
+          <text x="42" y="47" fontSize="10.5" fontWeight="800" fontFamily="monospace" fill="#FFFDF6">
+            SUBMITSAFE · READINESS CHECK
+          </text>
+          <rect x="276" y="34" width="66" height="18" rx="4" fill="#F4D36C" stroke="#22211F" strokeWidth="1.5" />
+          <text x="309" y="46" textAnchor="middle" fontSize="8.8" fontWeight="800" fontFamily="monospace" fill="#22211F">
+            40/30/30
+          </text>
+          {[
+            { y: 74, label: "CLASS 12 MARKSHEET", badge: "MATCHED", fill: "#8FE3C0" },
+            { y: 112, label: "OFFICIAL SOURCE CHECK", badge: "VERIFIED", fill: "#F4D36C" },
+            { y: 150, label: "OWNER STORAGE ISOLATION", badge: "RLS ACTIVE", fill: "#D9EBFF" },
+          ].map((row) => (
+            <g key={row.label}>
+              <rect x="42" y={row.y} width="296" height="28" rx="5" fill="#EEE9DC" stroke="#22211F" strokeWidth="1.8" />
+              <circle cx="58" cy={row.y + 14} r="6.5" fill={row.fill} stroke="#22211F" strokeWidth="1.5" />
+              <path d={`M54.5 ${row.y + 14}l2.5 2.5 4.5-4.8`} fill="none" stroke="#22211F" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+              <text x="72" y={row.y + 17.5} fontSize="9.5" fontWeight="700" fontFamily="monospace" fill="#22211F">
+                {row.label}
+              </text>
+              <rect x="256" y={row.y + 6} width="72" height="16" rx="3" fill={row.fill} stroke="#22211F" strokeWidth="1.4" />
+              <text x="292" y={row.y + 17} textAnchor="middle" fontSize="7.6" fontWeight="800" fontFamily="monospace" fill="#22211F">
+                {row.badge}
+              </text>
+            </g>
+          ))}
+        </svg>
+      );
+    case "paid-by-pixels":
+      return (
+        <svg viewBox="0 0 380 230" role="img" aria-label="Paid by Pixels studio showcase and A4 PDF generator preview">
+          <rect width="380" height="230" fill="#22211F" />
+          <rect x="24" y="26" width="186" height="178" rx="6" fill="#FFFDF6" stroke="#22211F" strokeWidth="2.5" />
+          <rect x="38" y="40" width="158" height="28" fill="#F4D36C" stroke="#22211F" strokeWidth="2" />
+          <text x="117" y="58" textAnchor="middle" fontSize="10.5" fontWeight="900" fontFamily="monospace" fill="#22211F">
+            PAID BY PIXELS
+          </text>
+          {[0, 1, 2, 3, 4, 5].map((i) => {
+            const col = i % 3;
+            const row = Math.floor(i / 3);
+            const colors = ["#2949DB", "#EC573B", "#8FE3C0", "#F4D36C", "#E4E9D9", "#2949DB"];
+            return (
+              <rect
+                key={i}
+                x={38 + col * 54}
+                y={82 + row * 48}
+                width="48"
+                height="40"
+                rx="4"
+                fill={colors[i]}
+                stroke="#22211F"
+                strokeWidth="1.8"
+              />
+            );
+          })}
+          <text x="38" y="191" fontSize="8.5" fontWeight="700" fontFamily="monospace" fill="#57534C">
+            6 SHOWCASES · GSAP + 3D
+          </text>
+          <g className="svg-bob">
+            <rect x="228" y="34" width="128" height="162" rx="5" fill="#FFFDF6" stroke="#EC573B" strokeWidth="2.5" />
+            <rect x="242" y="48" width="100" height="16" fill="#22211F" />
+            <text x="292" y="59.5" textAnchor="middle" fontSize="8.5" fontWeight="700" fontFamily="monospace" fill="#F4D36C">
+              A4 PDF EXPORT
+            </text>
+            <rect x="242" y="76" width="84" height="8" fill="#E4E9D9" />
+            <rect x="242" y="92" width="100" height="8" fill="#E4E9D9" />
+            <rect x="242" y="108" width="72" height="8" fill="#E4E9D9" />
+            <rect x="242" y="132" width="100" height="22" rx="4" fill="#2949DB" />
+            <text x="292" y="146.5" textAnchor="middle" fontSize="8.2" fontWeight="800" fontFamily="monospace" fill="#FFFDF6">
+              QUOTE PRE-FILL ↗
+            </text>
+          </g>
+        </svg>
+      );
     case "mediguide":
       return (
         <svg viewBox="0 0 380 230" role="img" aria-label="MediGuide AI medicine identification graphic">
