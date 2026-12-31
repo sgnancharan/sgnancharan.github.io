@@ -1,7 +1,7 @@
-# 🖋️ S. Gnan Charan | Editorial Portfolio
-### *Handcrafted Spatial Workbench, Tactile Storytelling & Interactive Engineering Exhibition*
+# S. Gnan Charan | Developer Portfolio
+### *AI & ML student · Systems developer · Embedded, Linux & web engineering*
 
-[![Live Site](https://img.shields.io/badge/Live-charan.coded.in.net-2949DB?style=for-the-badge&logo=githubpages&logoColor=white)](https://charan.coded.in.net/)
+[![Live Portfolio](https://img.shields.io/badge/Portfolio-charan.coded.in.net-2949DB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://charan.coded.in.net/)\n[![GitHub](https://img.shields.io/badge/GitHub-sgnancharan-181717?style=for-the-badge&logo=github)](https://github.com/sgnancharan)\n[![LinkedIn](https://img.shields.io/badge/LinkedIn-S.%20Gnan%20Charan-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/s-gnan-charan-994a1b349/)
 [![Next.js](https://img.shields.io/badge/Next.js%2016-Static%20Export-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-149eca?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Strict%205.x-3178c6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
