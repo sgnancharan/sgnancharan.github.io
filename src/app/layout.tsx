@@ -54,9 +54,9 @@ const silkscreen = Silkscreen({
 
 const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://charan.coded.in.net/";
 const SITE_URL = rawSiteUrl.endsWith("/") ? rawSiteUrl : `${rawSiteUrl}/`;
-const SITE_TITLE = "Charan — S. Gnan Charan | Portfolio";
+const SITE_TITLE = "S. Gnan Charan | Developer Portfolio";
 const SITE_DESCRIPTION =
-  "Official portfolio of Charan (S. Gnan Charan / Salapu Gnan Charan), AI & ML developer at NIAT / NSRIT in Visakhapatnam building local AI (ARYA), MediGuide, SubmitSafe, ESP32, OpenWrt, and Linux systems.";
+  "Portfolio of S. Gnan Charan, a developer exploring artificial intelligence, embedded systems, networking, Linux infrastructure and software engineering.";
 
 export const viewport: Viewport = {
   themeColor: "#F7F4EC",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,
-  applicationName: "Charan — S. Gnan Charan Portfolio",
+  applicationName: "S. Gnan Charan — Developer Portfolio",
   keywords: [
     "Charan",
     "Gnan Charan",
@@ -77,6 +77,12 @@ export const metadata: Metadata = {
     "sgnancharan",
     "Charan portfolio",
     "Gnan Charan portfolio",
+    "S Gnan Charan portfolio",
+    "S Gnan Charan developer",
+    "Gnan Charan developer",
+    "AI and ML student",
+    "embedded systems developer",
+    "Linux infrastructure",
     "Visakhapatnam developer",
     "NIAT NSRIT",
   ],
@@ -98,7 +104,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "profile",
-    siteName: "Charan — S. Gnan Charan",
+    siteName: "S. Gnan Charan — Developer Portfolio",
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
     url: SITE_URL,
@@ -141,8 +147,8 @@ const jsonLd = {
       "@type": "WebSite",
       "@id": `${SITE_URL}#website`,
       url: SITE_URL,
-      name: "Charan",
-      alternateName: ["S. Gnan Charan", "Gnan Charan", "Charan Portfolio", "charan.coded.in.net"],
+      name: "S. Gnan Charan Portfolio",
+      alternateName: ["S. Gnan Charan", "Gnan Charan", "Charan", "Developer Portfolio", "charan.coded.in.net"],
       inLanguage: "en",
     },
     {
